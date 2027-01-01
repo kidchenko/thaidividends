@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31T19:13:49.172Z",
+  "asOf": "2027-01-01T19:13:16.545Z",
   "prices": {
     "1DIV": {
       "close": 13.98,
@@ -15,8 +15,8 @@
     },
     "3BBIF": {
       "close": 5.94,
-      "change": 0.03999996,
-      "changePercent": 0.67796546,
+      "change": 0,
+      "changePercent": 0,
       "asOfDate": "2026-12-30"
     },
     "88TH": {
@@ -969,8 +969,8 @@
     },
     "BRRGIF": {
       "close": 3.08,
-      "change": 0.01999998,
-      "changePercent": 0.6535942,
+      "change": 0,
+      "changePercent": 0,
       "asOfDate": "2026-12-30"
     },
     "BSBM": {
@@ -1761,8 +1761,8 @@
     },
     "EGATIF": {
       "close": 5.88,
-      "change": -0.01999998,
-      "changePercent": -0.33898273,
+      "change": 0,
+      "changePercent": 0,
       "asOfDate": "2026-12-30"
     },
     "EGCO": {
@@ -3203,7 +3203,7 @@
       "close": 1.54,
       "change": 0,
       "changePercent": 0,
-      "asOfDate": "2026-12-29"
+      "asOfDate": "2026-12-31"
     },
     "M-STOR": {
       "close": 6.9,
@@ -5655,8 +5655,8 @@
     },
     "SUPEREIF": {
       "close": 6.28,
-      "change": 0.10000038,
-      "changePercent": 1.6181293,
+      "change": 0,
+      "changePercent": 0,
       "asOfDate": "2026-12-30"
     },
     "SUSCO": {
@@ -6087,8 +6087,8 @@
     },
     "TLHPF": {
       "close": 4.94,
-      "change": 0.03999996,
-      "changePercent": 0.8163257,
+      "change": 0,
+      "changePercent": 0,
       "asOfDate": "2026-12-30"
     },
     "TLI": {
@@ -6423,8 +6423,8 @@
     },
     "TTLPF": {
       "close": 7.14,
-      "change": 0.01999998,
-      "changePercent": 0.28089863,
+      "change": 0,
+      "changePercent": 0,
       "asOfDate": "2026-12-30"
     },
     "TTT": {
